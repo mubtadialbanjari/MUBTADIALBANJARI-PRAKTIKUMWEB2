@@ -17,7 +17,7 @@
 </nav>
         @yield('content')
         <div class="text-center bg-light p-4 fixed-bottom">
-        &copy; Ahmad Nor Faizal - 2310010269
+        &copy; Mubtadi Al Banjari - 2310010174
         </div>
     <p></p>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
